@@ -1,0 +1,16 @@
+{
+  "name": "slop-critic",
+  "owner": {
+    "name": "LuuHung247"
+  },
+  "plugins": [
+    {
+      "name": "slop-critic",
+      "source": "./",
+      "description": "Harsh, exact critique of AI-generated pictures, ending with orders for the next version"
+    }
+  ],
+  "metadata": {
+    "description": "Art critique for AI-generated pictures"
+  }
+}
