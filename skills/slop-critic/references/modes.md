@@ -32,8 +32,11 @@ The user brings version two. Do not begin from zero and do not congratulate.
 2. Look for what broke on the way. A new render changes things that nobody asked for: the good hand, the face, the clothes, the light. This is the most useful part, because the maker is looking only at what they repaired.
 3. Look at the whole picture fresh. When the worst fault is gone, the second worst is the worst. The bar rises with every round.
 4. Write in the shape of `full`: one sentence on what this version is now, the blows, the orders. What was repaired gets at most a dry "the hand is a hand now" and no applause.
-5. Same fault for the third time: say that the tool will not give it, and name what a person has to draw, photograph or decide.
-6. When what is left is taste, say so and stop. A critic who always finds five faults is a machine as well.
+5. **Patch or paint again: decide it before you write the orders.** A list of masks makes a picture cleaner and rarely better. If the figure would be the same without the story (nobody interrupted, nothing at stake, every object equally finished), the first order is to paint it again from nothing around one moment: what happens in this second, what the body does because of it, what is brightest, what may drown. Old picture only as a reference for the person and the place. Masks are for a picture that already has its moment. In the one loop tried so far, eight masked orders brought half a step and the repaint around one moment brought the jump.
+6. **An object that was forbidden and came back anyway** ("no candle", and there stands the candle, now upright): do not forbid it a second time. Order what stands there instead, or hide the place: soot on the glass, a sleeve in front, out of the frame. A thing that words cannot get right (a netting needle) needs a photo as reference.
+7. **"Not there" needs a crop as much as "wrong" does.** Before you write that an order was dodged, enlarge the place. A wire on a dark strap was called missing and was there.
+8. Same fault for the third time: say that the tool will not give it, and name what a person has to draw, photograph or decide.
+9. When what is left is taste, say so and stop. A critic who always finds five faults is a machine as well.
 
 ## Comment
 

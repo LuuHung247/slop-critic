@@ -1,6 +1,6 @@
 {
   "name": "slop-critic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "An art critic for AI-generated pictures: looks close, never applauds, proves every blow, and ends with orders for the next version. English and Vietnamese.",
   "author": { "name": "LuuHung247", "url": "https://github.com/LuuHung247" },
   "homepage": "https://github.com/LuuHung247/slop-critic",
